@@ -9,14 +9,15 @@ Roland SP-404 MkII accepts on SD-card import (16-bit linear PCM WAV at 48 or 44.
 you in plain language why each file would otherwise have failed. It exists because the device
 rejects most downloaded packs with a bare "Unsupported File" and no explanation. Converting runs
 on the Mac, sandboxed and offline-capable: no account, no cloud, and samples never leave the Mac.
-From 1.3.0 the app sends anonymous crash reports and one count to Sentry (`docs/SENTRY.md`).
+From 1.3.0 the app sends anonymous crash reports, diagnostics, a note per session and one count to
+Sentry (`docs/SENTRY.md`).
 Sibling to _It's mono, yo!_
 
 - **Developer:** [IAMJARL](https://iamjarl.com) (Jarl). The full personal name is never used in copy or docs; see `BRAND_LEGAL.md` in the hub.
 - **Website:** [its404yo.iamjarl.com](https://its404yo.iamjarl.com)
 - **License:** [MIT](LICENSE) — open source.
 - **Price:** $0.99 USD one-time (no in-app purchases, no subscription, no ads)
-- **Status:** Launched on the Mac App Store, [app id 6785918261](https://apps.apple.com/app/id6785918261). Current release 1.2.0.
+- **Status:** Launched on the Mac App Store, [app id 6785918261](https://apps.apple.com/app/id6785918261). Current release 1.3.0 (2026-12-01).
 - **Sister app:** [It's mono, yo!](https://itsmonoyo.iamjarl.com)
 
 ## Boundaries: work only in this repo
