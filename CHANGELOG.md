@@ -6,7 +6,7 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
-## [1.3.0] - 2026-11-28
+## [1.3.0] - 2026-12-01
 
 ### Added
 - Anonymous crash reports, MetricKit diagnostics, crash-free sessions and one count (a conversion
