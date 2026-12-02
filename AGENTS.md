@@ -87,7 +87,8 @@ and write results there, not here. `BOOTSTRAP_PROMPT.md` in that repo has the fu
 
 When the app ships a version, changes price or OS floor, or gains or loses a feature, update the
 lines in this file in the same change. A stale AGENTS.md is worse than none: an assistant will
-build on what it says.
+build on what it says. The site's JSON-LD in `site/index.html` (`softwareVersion`, the offer's
+`price`) changes with it, since search engines read the version from there.
 
 ## App features (be precise — do not invent features that don't exist)
 
