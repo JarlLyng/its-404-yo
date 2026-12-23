@@ -15,6 +15,9 @@ installation ID as the user, as every session's `did` and on every metric, plus
 - **One shared user, `anonymous`,** set right after `SentrySDK.start` and again on every event in
   `beforeSend` (crashes, errors and MetricKit diagnostics all pass through it).
 - **No device IDs:** `beforeSend` drops `contexts.app.device_app_hash` and `contexts.device.id`.
+- **Kept, and named on the privacy page:** the SDK's own coarse facts about the Mac, among them
+  its model, macOS version, `device.locale` and `contexts.culture` (language, region, calendar,
+  time zone). None of them points to a person or a Mac.
 - **Sessions without an ID:** sentry-cocoa sets a session's `did` from the `INSTALLATION` file in
   its cache directory and has no option to change it. The app writes `anonymous` into that file
   before the SDK starts, so every install reports the same `did`. This relies on SDK internals,
